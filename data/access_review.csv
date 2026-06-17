@@ -1,0 +1,7 @@
+user,system,role,mfa_enabled,last_login_days,business_owner,employment_status
+alex@example.org,GitLab,admin,true,12,Security,active
+casey@example.org,Cloudflare,super_admin,false,6,Infrastructure,active
+jordan@example.org,Google Workspace,billing_admin,true,66,Finance,active
+riley@example.org,HackerOne,admin,true,130,Security,active
+former.contractor@example.org,GitLab,developer,true,22,Engineering,terminated
+unowned.bot@example.org,Monitoring,owner,true,3,,active

@@ -1,0 +1,38 @@
+[
+  {
+    "report_id": "BB-101",
+    "title": "Account takeover through weak OAuth redirect validation",
+    "severity": "high",
+    "asset": "dashboard.example.org",
+    "impact": "Potential session theft for authenticated users",
+    "reproduction_steps": "Submit crafted redirect_uri and capture authorization code.",
+    "duplicate_of": ""
+  },
+  {
+    "report_id": "BB-102",
+    "title": "Missing security header on marketing subdomain",
+    "severity": "low",
+    "asset": "www.example.org",
+    "impact": "Defense-in-depth issue",
+    "reproduction_steps": "Inspect response headers.",
+    "duplicate_of": ""
+  },
+  {
+    "report_id": "BB-103",
+    "title": "Possible SQL injection",
+    "severity": "critical",
+    "asset": "",
+    "impact": "",
+    "reproduction_steps": "",
+    "duplicate_of": ""
+  },
+  {
+    "report_id": "BB-104",
+    "title": "Reflected XSS on old campaign page",
+    "severity": "medium",
+    "asset": "campaign.example.org",
+    "impact": "Script execution in victim browser",
+    "reproduction_steps": "Append payload to query parameter.",
+    "duplicate_of": "BB-088"
+  }
+]

@@ -1,0 +1,5 @@
+alert_id,reported_at,indicator,target,reported_by,signals,notes
+PH-001,2026-06-01T14:04:00Z,aptos-airdrop[.]claims,community,brand_monitoring,credential_capture;brand_impersonation;domain_lookalike,Fake airdrop page requests wallet connection and seed phrase.
+PH-002,2026-06-02T09:15:00Z,aptos-support[.]help,employees,employee,suspicious_login_collection;fake_support,Fake support portal requests SSO login.
+PH-003,2026-06-03T18:30:00Z,social-profile-aptos-help,community,community_report,social_impersonation,Impersonation account replying to support requests.
+PH-004,2026-06-04T11:20:00Z,forum mention,developers,community_report,,Mentioned Aptos in unrelated developer forum thread.
