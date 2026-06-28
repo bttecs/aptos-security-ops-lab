@@ -1,4 +1,4 @@
-# Aptos Security Operations Lab
+#  Security Operations Lab
 
 Portfolio project built from the Aptos Foundation Security Analyst job description.
 
